@@ -1,0 +1,211 @@
+index.html
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>UMICO | Printable Merch</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --matcha: #cfe3b4;
+      --matcha-dark: #9fbe8a;
+      --cream: #f8f9f2;
+      --green-text: #4f6b3c;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--matcha);
+      color: var(--green-text);
+    }
+
+    header {
+      background: var(--cream);
+      border-bottom: 4px solid var(--matcha-dark);
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    .card {
+      background: var(--cream);
+      border-radius: 20px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 8px 0 var(--matcha-dark);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .merch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .item {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 1rem;
+      text-align: center;
+      border: 2px dashed var(--matcha-dark);
+    }
+
+    .item h3 {
+      margin: 0.5rem 0;
+    }
+
+    .price {
+      font-weight: bold;
+      margin-top: 0.3rem;
+    }
+
+    .note {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    .cta a {
+      background: var(--matcha-dark);
+      color: white;
+      padding: 0.9rem 1.6rem;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>UMICO</h1>
+  <p>☘️ Printable Merch • Custom & Cute • Japanese Vibes ☘️</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🍵 About UMICO</h2>
+    <p style="text-align:center">
+      I make cute printable merch with cozy matcha vibes ✧  
+      Everything is customizable and made with love!  
+      <br><br>
+      <strong>Order through DMs 💌</strong>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🌿 Printable Merch Menu</h2>
+
+    <div class="merch-grid">
+
+      <div class="item">
+        <h3>Photocards</h3>
+        <p class="price">60 DA each</p>
+      </div>
+
+      <div class="item">
+        <h3>Polaroids</h3>
+        <p class="price">50 DA each</p>
+        <p class="note">3 for 200 DA</p>
+      </div>
+
+      <div class="item">
+        <h3>Stickers</h3>
+        <p class="price">Pack of 10 – 250 DA</p>
+        <p class="note">Individual: 20–50 DA (size based)</p>
+      </div>
+
+      <div class="item">
+        <h3>Mini Posters</h3>
+        <p class="price">3 for 400 DA</p>
+      </div>
+
+      <div class="item">
+        <h3>Posters (A4)</h3>
+        <p class="price">400 DA</p>
+      </div>
+
+      <div class="item">
+        <h3>Postcards</h3>
+        <p class="price">250 DA</p>
+      </div>
+
+      <div class="item">
+        <h3>Pins</h3>
+        <p class="price">200 DA</p>
+      </div>
+
+      <div class="item">
+        <h3>🎁 Mystery Bag</h3>
+        <p class="price">380 DA</p>
+        <p class="note">10 stickers + 2 photocards</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="card cta">
+    <h2>💌 How to Order</h2>
+    <p>
+      Send me a DM on Instagram or TikTok with:<br>
+      • Item name<br>
+      • Quantity<br>
+      • Custom details (if any)
+    </p>
+    <br>
+    <a href="#">DM TO ORDER</a>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 UMICO ☘️ little things, big magic
+</footer>
+
+</body>
+</html>
